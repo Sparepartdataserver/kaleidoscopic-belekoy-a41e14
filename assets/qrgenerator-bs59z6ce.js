@@ -1,0 +1,1 @@
+const o=t=>{const e=Date.now().toString(36).toUpperCase(),n=Math.random().toString(36).substring(2,8).toUpperCase();return`QR-${t.toUpperCase()}-${e}${n}`},s=(t,e)=>e?`SPAREPART:${t}:${e}`:`SPAREPART:${t}`,a=(t,e)=>e?`RACK:${t}:${e}`:`RACK:${t}`;export{o as a,a as b,s as g};
